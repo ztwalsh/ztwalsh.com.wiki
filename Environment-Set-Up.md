@@ -19,15 +19,13 @@
 * Once done you may exit the virtualbox
 * `$ exit`
 
-## Configure your Dev Box ###Update Ubuntu $ sudo apt-get update
-
-### Install Apache 2 $ sudo apt-get install apache2
-
-### Install PHP 5.5 $ sudo apt-get install php5
-
-### Install and run all MySQL versions $ sudo apt-get install mysql-client-core-5.6
-$ sudo apt-get install mysql-client-5.5
-$ sudo apt-get install mysql-server-5.5
+## Configure your Dev Box 
+* Update Ubuntu `$ sudo apt-get update`
+* Install Apache 2 `$ sudo apt-get install apache2`
+* Install PHP 5.5 `$ sudo apt-get install php5`
+* Install and run all MySQL versions `$ sudo apt-get install mysql-client-core-5.6`
+* `$ sudo apt-get install mysql-client-5.5`
+* `$ sudo apt-get install mysql-server-5.5`
 
 ### Start up the MySQL Server $ sudo mysql start
 
