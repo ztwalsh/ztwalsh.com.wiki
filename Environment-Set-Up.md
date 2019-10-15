@@ -1,8 +1,9 @@
-##Download and install the required software (all free)
+## Download and install the required software (all free)
 
 VirtualBox
 Vagrant
-##Create a local development space
+
+## Create a local development space
 
 Create a folder anywhere on your machine
 Download the Vagrantfile included in this repo
@@ -17,32 +18,33 @@ Continue the set up process by going into the newly created virtual box
 $ vagrant ssh
 Once done you may exit the virtualbox
 $ exit
-##Configure your Dev Box ###Update Ubuntu $ sudo apt-get update
 
-###Install Apache 2 $ sudo apt-get install apache2
+## Configure your Dev Box ###Update Ubuntu $ sudo apt-get update
 
-###Install PHP 5.5 $ sudo apt-get install php5
+### Install Apache 2 $ sudo apt-get install apache2
 
-###Install and run all MySQL versions $ sudo apt-get install mysql-client-core-5.6
+### Install PHP 5.5 $ sudo apt-get install php5
+
+### Install and run all MySQL versions $ sudo apt-get install mysql-client-core-5.6
 $ sudo apt-get install mysql-client-5.5
 $ sudo apt-get install mysql-server-5.5
 
-###Start up the MySQL Server $ sudo mysql start
+### Start up the MySQL Server $ sudo mysql start
 
-####Additional helpful commands $ sudo service mysql status
+#### Additional helpful commands $ sudo service mysql status
 $ sudo service mysql restart
 $ mysql -u root -proot
 $ showdatabases;
 $ select host from mysql.user;
 `$ mysqldump -u root -p[root_password] [database_name] > dumpfilename.sql``
 
-##Access to Database via localhost ###Allow access to mysql on virtualbox from localhost (Sometimes may need to restart server and do this command again)
+## Access to Database via localhost ###Allow access to mysql on virtualbox from localhost (Sometimes may need to restart server and do this command again)
 $ mysql -u root —proot -e "GRANT ALL PRIVILEGES ON *.* TO 'root'@'%' IDENTIFIED BY '' WITH GRANT OPTION; FLUSH PRIVILEGES;"
 
-###Find the IP address for the MySQL server (cat - shows contents of text file | grep - searches for value of given key)
+### Find the IP address for the MySQL server (cat - shows contents of text file | grep - searches for value of given key)
 $ cat /etc/mysql/my.cnf | grep bind-address
 
-##Connect Via Sequel Pro MySql Host: 127.0.0.1
+## Connect Via Sequel Pro MySql Host: 127.0.0.1
 Database username (mine): root
 Database passowrd (mine): root
 
