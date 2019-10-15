@@ -27,14 +27,14 @@
 * `$ sudo apt-get install mysql-client-5.5`
 * `$ sudo apt-get install mysql-server-5.5`
 
-### Start up the MySQL Server $ sudo mysql start
+## Start up the MySQL Server $ sudo mysql start
 
 * Additional helpful commands `$ sudo service mysql status`
-`$ sudo service mysql restart`
-`$ mysql -u root -proot`
-`$ showdatabases;`
-`$ select host from mysql.user;`
-`$ mysqldump -u root -p[root_password] [database_name] > dumpfilename.sql``
+* `$ sudo service mysql restart`
+* `$ mysql -u root -proot`
+* `$ showdatabases;`
+* `$ select host from mysql.user;`
+* `$ mysqldump -u root -p[root_password] [database_name] > dumpfilename.sql``
 
 ## Access to Database via localhost 
 * Allow access to mysql on virtualbox from localhost (Sometimes may need to restart server and do this command again)
