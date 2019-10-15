@@ -27,8 +27,8 @@
 * `$ sudo apt-get install mysql-client-5.5`
 * `$ sudo apt-get install mysql-server-5.5`
 
-## Start up the MySQL Server $ sudo mysql start
-
+## Start up the MySQL Server
+* `$ sudo mysql start`
 * Additional helpful commands `$ sudo service mysql status`
 * `$ sudo service mysql restart`
 * `$ mysql -u root -proot`
