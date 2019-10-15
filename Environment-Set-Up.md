@@ -1,23 +1,23 @@
 ## Download and install the required software (all free)
 
-VirtualBox
-Vagrant
+* VirtualBox
+* Vagrant
 
 ## Create a local development space
 
-Create a folder anywhere on your machine
-Download the Vagrantfile included in this repo
-Place the Vagrantfile into the folder you created
-Open up Terminal (applications/utilities)
-Navigate to that folder within terminal
-$ cd <PATH TO FOLDER>
-Once in the folder, start vagrant
-$ vagrant up
-This will create a virtual box automatically
-Continue the set up process by going into the newly created virtual box
-$ vagrant ssh
-Once done you may exit the virtualbox
-$ exit
+* Create a folder anywhere on your machine
+* Download the Vagrantfile included in this repo
+* Place the Vagrantfile into the folder you created
+* Open up Terminal (applications/utilities)
+* Navigate to that folder within terminal
+* `$ cd <PATH TO FOLDER>`
+* Once in the folder, start vagrant
+* `$ vagrant up`
+* This will create a virtual box automatically
+* Continue the set up process by going into the newly created virtual box
+* `$ vagrant ssh`
+* Once done you may exit the virtualbox
+* `$ exit`
 
 ## Configure your Dev Box ###Update Ubuntu $ sudo apt-get update
 
