@@ -22,10 +22,10 @@
 ## Configure your Dev Box 
 * Update Ubuntu `$ sudo apt-get update`
 * Install Apache 2 `$ sudo apt-get install apache2`
-* Install PHP 5.5 `$ sudo apt-get install php5`
+* Install PHP 5.5 `$ sudo apt-get install php`
 * Install and run all MySQL versions `$ sudo apt-get install mysql-client-core-5.6`
-* `$ sudo apt-get install mysql-client-5.5`
-* `$ sudo apt-get install mysql-server-5.5`
+* `$ sudo apt-get install mysql-client`
+* `$ sudo apt-get install mysql-server`
 
 ## Start up the MySQL Server
 * `$ sudo mysql start`
