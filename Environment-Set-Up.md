@@ -40,12 +40,16 @@
 * Allow access to mysql on virtualbox from localhost (Sometimes may need to restart server and do this command again)
 * `$ mysql -u root —proot -e "GRANT ALL PRIVILEGES ON *.* TO 'root'@'%' IDENTIFIED BY '' WITH GRANT OPTION; FLUSH PRIVILEGES;"`
 
-### Find the IP address for the MySQL server (cat - shows contents of text file | grep - searches for value of given key)
-$ cat /etc/mysql/my.cnf | grep bind-address
+### Find the IP address for the MySQL server 
+* `cat - shows contents of text file | grep - searches for value of given key`
+* `cat /etc/mysql/my.cnf | grep bind-address`
 
 ## Connect Via Sequel Pro MySql Host: 127.0.0.1
-Database username (mine): root
-Database passowrd (mine): root
+* `Database username (mine): root`
+* `Database passowrd (mine): root`
+
+## Github connection with local 2FA
+* Remember to use Personal Access Tokens: https://github.com/settings/tokens
 
 
 IP: 127.0.0.1
