@@ -48,11 +48,10 @@
 * `Database username (mine): root`
 * `Database passowrd (mine): root`
 
-## Github connection with local 2FA
-* Remember to use Personal Access Tokens: https://github.com/settings/tokens
-
-
 IP: 127.0.0.1
 Username: vagrant
 Password: vagrant (or insecure_private_key)
 Port: 2222
+
+## Github connection with local 2FA
+* Remember to use Personal Access Tokens: https://github.com/settings/tokens
